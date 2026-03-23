@@ -1,0 +1,6 @@
+yfinance>=0.2.36
+firecrawl-py>=0.0.16
+python-dotenv>=1.0.0
+pandas>=2.0.0
+reportlab>=4.0.0
+requests>=2.31.0

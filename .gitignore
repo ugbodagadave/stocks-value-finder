@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+
+# Cache and generated outputs
+.cache/
+results/
+shortlist.json
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+
+# Claude Code project files (internal, not for distribution)
+CLAUDE.md
+.claude/
+spec.md
+plan.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
